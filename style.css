@@ -1,0 +1,56 @@
+body {
+    font-family: Segoe UI, Tahoma, sans-serif;
+    background-color: rgb(116, 36, 36);
+    margin: 0;
+    color: white;
+}
+
+header {
+    background-color: rgb(216, 61, 61);
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    background-color: rgb(228, 102, 217);
+    margin: 0;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-item {
+    text-align: center;
+    padding: 20px;
+    background-image: linear-gradient(to right, rgb(3, 8, 92), rgb(3, 65, 8));
+    color: black;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.menu-item img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+#effect1 {
+    background-color: burlywood;
+    color: darkgreen;
+    padding: 10px;
+    font-weight: bold;
+}
+
+section:hover {
+    background: radial-gradient(circle, pink, beige);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+}
